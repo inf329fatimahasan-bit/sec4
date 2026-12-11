@@ -1,0 +1,53 @@
+‏<!DOCTYPE html>
+‏<html lang="ar" dir="rtl">
+‏<head>
+‏    <meta charset="UTF-8">
+‏    <title>كَلِمٌ مندثر</title>
+‏    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+‏    <link rel="stylesheet" href="style.css">
+‏</head>
+‏<body>
+‏    <header>
+‏        <h1>كَلِمٌ مندثر</h1>
+‏        <p class="subtitle">مختارات من روائع الشعر العربي الأصيل</p>
+‏        <div class="controls">
+‏            <input type="text" id="searchInput" placeholder="ابحث باسم الشاعر أو القصيدة...">
+‏            <select id="poetFilter"><option value="الكل">جميع الشعراء</option></select>
+‏            <select id="eraFilter"><option value="الكل">جميع العصور</option></select>
+‏            <div class="filter-btns">
+‏                <button class="active" data-cat="الكل">الكل</button>
+‏                <button data-cat="فخر">فخر</button>
+‏                <button data-cat="حماسة">حماسة</button>
+‏                <button data-cat="غزل">غزل</button>
+                        <button data-cat="مدح">مدح</button>
+                         <button data-cat="هجاء">هجاء</button>
+                          <button data-cat="طبيعة">طبيعة</button>
+‏            </div>
+‏        </div>
+‏    </header>
+
+‏    <div class="main-container">
+‏        <main id="poemsContainer"></main>
+‏        <aside id="suggestedSidebar">
+‏            <div class="suggested-card">
+‏                <span class="badge">◈ مختارة اليوم ◈</span>
+‏                <h3 id="sugTitle"></h3>
+‏                <p id="sugPoet" class="meta"></p>
+‏                <p id="sugText" class="poem-text"></p>
+‏                <button class="action-btn" onclick="openModal('poet')">عن الشاعر</button>
+‏                <button class="action-btn" onclick="openModal('poem')">تفسير القصيدة</button>
+‏            </div>
+‏        </aside>
+‏    </div>
+
+‏    <div id="modal" class="modal">
+‏        <div class="modal-content">
+‏            <h3 id="modalTitle"></h3>
+‏            <p id="modalBody"></p>
+‏            <button class="close-btn" onclick="closeModal()">إغلاق</button>
+‏        </div>
+‏    </div>
+
+‏    <script src="script.js"></script>
+‏</body>
+</html>
